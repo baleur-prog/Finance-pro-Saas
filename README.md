@@ -112,7 +112,7 @@ finance-saas/
 ### Tableau de Bord
 - **KPI dynamiques** : Mise à jour automatique des indicateurs
 - **Graphiques interactifs** : Chart.js avec contrôles de période
-- **Données simulées** : Exemples réalistes pour démonstration
+- **Données simulées** : Exemples pour démonstration
 - **Responsive** : Adaptation automatique à tous les écrans
 
 ### Gestion des Portefeuilles
@@ -205,8 +205,8 @@ Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
 
 ## 👥 Auteurs
 
-- **Développeur** : Assistant IA
-- **Design** : Inspiré des meilleures pratiques SaaS
+- **Développeur** : EBALA BISSEGUE QUENTIN
+- **Design** : Inspiré des meilleures pratiques SaaS sur le marché
 - **Documentation** : Complète et maintenue
 
 ## 🙏 Remerciements
